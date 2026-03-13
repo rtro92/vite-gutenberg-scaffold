@@ -1,0 +1,30 @@
+{
+  "_jsx-runtime-YW2zqDb4.js": {
+    "file": "assets/jsx-runtime-YW2zqDb4.js",
+    "name": "jsx-runtime"
+  },
+  "src/second-block/index.js": {
+    "file": "assets/second-block.js",
+    "name": "second-block",
+    "src": "src/second-block/index.js",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-YW2zqDb4.js"
+    ],
+    "css": [
+      "assets/second-block.css"
+    ]
+  },
+  "src/vite-blocks/index.js": {
+    "file": "assets/vite-blocks.js",
+    "name": "vite-blocks",
+    "src": "src/vite-blocks/index.js",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-YW2zqDb4.js"
+    ],
+    "css": [
+      "assets/second-block.css"
+    ]
+  }
+}

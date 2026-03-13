@@ -1,0 +1,10 @@
+(function(f,_,k,s){"use strict";var l=document.createElement("style");l.textContent=`.wp-block-create-block-vite-blocks{background-color:#21759b;color:#fff;padding:2px}.wp-block-create-block-vite-blocks{border:1px dotted #f00}
+/*$vite$:1*/`,document.head.appendChild(l);var i={exports:{}},r={};/**
+ * @license React
+ * react-jsx-runtime.production.min.js
+ *
+ * Copyright (c) Facebook, Inc. and its affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */var m=_,b=Symbol.for("react.element"),v=Symbol.for("react.fragment"),x=Object.prototype.hasOwnProperty,y=m.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner,h={key:!0,ref:!0,__self:!0,__source:!0};function p(o,e,u){var t,n={},c=null,a=null;u!==void 0&&(c=""+u),e.key!==void 0&&(c=""+e.key),e.ref!==void 0&&(a=e.ref);for(t in e)x.call(e,t)&&!h.hasOwnProperty(t)&&(n[t]=e[t]);if(o&&o.defaultProps)for(t in e=o.defaultProps,e)n[t]===void 0&&(n[t]=e[t]);return{$$typeof:b,type:o,key:c,ref:a,props:n,_owner:y.current}}r.Fragment=v,r.jsx=p,r.jsxs=p,i.exports=r;var d=i.exports;function w(){return d.jsx("p",{...s.useBlockProps(),children:k.__("second block from the editor","vite-blocks")})}function E(){return d.jsx("p",{...s.useBlockProps.save(),children:"second blocks – hello from the saved content!"})}const R={name:"create-block/second-block"};f.registerBlockType(R.name,{edit:w,save:E})})(wp.blocks,React,wp.i18n,wp.blockEditor);
